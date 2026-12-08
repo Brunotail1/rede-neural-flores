@@ -1,0 +1,13 @@
+               precision    recall  f1-score   support
+
+    Margarida      0.880     0.926     0.903        95
+Dente-de-leão      0.921     0.948     0.934       135
+         Rosa      0.856     0.927     0.890        96
+     Girassol      0.951     0.933     0.942       105
+       Tulipa      0.933     0.817     0.871       120
+
+     accuracy                          0.909       551
+    macro avg      0.908     0.910     0.908       551
+ weighted avg      0.911     0.909     0.909       551
+
+Acurácia no teste: 90.93%

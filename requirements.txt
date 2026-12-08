@@ -1,0 +1,6 @@
+tensorflow==2.22.0
+streamlit>=1.40
+numpy
+pillow
+matplotlib
+scikit-learn

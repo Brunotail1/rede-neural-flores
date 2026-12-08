@@ -1,0 +1,174 @@
+{
+  "acuracia_teste": 0.9093,
+  "perda_teste": 0.2832,
+  "melhor_acuracia_validacao": 0.9055,
+  "epocas_fase1": 9,
+  "epocas_fase2": 6,
+  "imagens": {
+    "total": 3670,
+    "treino": 2569,
+    "validacao": 550,
+    "teste": 551
+  },
+  "imagens_por_classe": {
+    "Margarida": 633,
+    "Dente-de-leão": 898,
+    "Rosa": 641,
+    "Girassol": 699,
+    "Tulipa": 799
+  },
+  "parametros_total": 2422597,
+  "parametros_treinaveis_fase2": 1691013,
+  "por_classe": {
+    "Margarida": {
+      "precisao": 0.88,
+      "recall": 0.926,
+      "f1": 0.903
+    },
+    "Dente-de-leão": {
+      "precisao": 0.921,
+      "recall": 0.948,
+      "f1": 0.934
+    },
+    "Rosa": {
+      "precisao": 0.856,
+      "recall": 0.927,
+      "f1": 0.89
+    },
+    "Girassol": {
+      "precisao": 0.951,
+      "recall": 0.933,
+      "f1": 0.942
+    },
+    "Tulipa": {
+      "precisao": 0.933,
+      "recall": 0.817,
+      "f1": 0.871
+    }
+  },
+  "matriz_confusao": [
+    [
+      88,
+      4,
+      2,
+      0,
+      1
+    ],
+    [
+      5,
+      128,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      89,
+      1,
+      4
+    ],
+    [
+      3,
+      3,
+      0,
+      98,
+      1
+    ],
+    [
+      3,
+      3,
+      13,
+      3,
+      98
+    ]
+  ],
+  "historico": {
+    "accuracy": [
+      0.7879,
+      0.8957,
+      0.9004,
+      0.919,
+      0.935,
+      0.9401,
+      0.9548,
+      0.9568,
+      0.9646,
+      0.9615,
+      0.9685,
+      0.9731,
+      0.9763,
+      0.977,
+      0.9794
+    ],
+    "loss": [
+      0.5715,
+      0.2978,
+      0.268,
+      0.228,
+      0.1873,
+      0.1712,
+      0.1277,
+      0.1177,
+      0.1083,
+      0.1191,
+      0.0959,
+      0.0764,
+      0.0762,
+      0.0652,
+      0.0607
+    ],
+    "val_accuracy": [
+      0.8709,
+      0.8673,
+      0.8909,
+      0.8855,
+      0.8909,
+      0.8927,
+      0.8727,
+      0.8909,
+      0.8745,
+      0.8982,
+      0.8927,
+      0.8982,
+      0.9055,
+      0.8964,
+      0.8964
+    ],
+    "val_loss": [
+      0.388,
+      0.3861,
+      0.3284,
+      0.3228,
+      0.3326,
+      0.3151,
+      0.3445,
+      0.3373,
+      0.3873,
+      0.3387,
+      0.3351,
+      0.3073,
+      0.3093,
+      0.3161,
+      0.3301
+    ]
+  },
+  "configuracao": {
+    "semente": 42,
+    "tamanho_imagem": 224,
+    "tamanho_lote": 32,
+    "epocas_fase1": 10,
+    "epocas_fase2": 6,
+    "taxa_aprendizado_fase1": 0.001,
+    "taxa_aprendizado_fase2": 1e-05,
+    "camadas_liberadas_fase2": 30,
+    "neuronios_camada_oculta": 128,
+    "dropout": 0.3,
+    "divisao": {
+      "treino": 0.7,
+      "validacao": 0.15,
+      "teste": 0.15
+    }
+  },
+  "tempo_treinamento_min": 7.6
+}
